@@ -1,5 +1,11 @@
 # Detroit Turn Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-turn`](https://github.com/detroit/detroit/tree/master/plugins/detroit-turn). Its release tags there are named `detroit-turn-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-turn) /
 [Report Issue](http://github.com/rubyworks/detroit-turn/issues) /
 [Repository](http://github.com/rubyworks/detroit-turn)
